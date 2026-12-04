@@ -10,7 +10,7 @@ export default function SiteHeader() {
 
   return (
     <header className="site-header">
-      <a className="wordmark" href="#home" onClick={closeMenu} aria-label="Form and Field home">
+      <a className="wordmark" href="/home" onClick={closeMenu} aria-label="Form and Field home">
         form<span>&</span>field
       </a>
       <SiteNavigation open={menuOpen} onNavigate={closeMenu} />
