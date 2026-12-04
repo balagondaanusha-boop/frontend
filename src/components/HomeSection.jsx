@@ -2,15 +2,15 @@ import React from "react";
 
 export default function HomeSection() {
   return (
-    <section className="hero section-wrap" id="home">
+    <section className="hero section-wrap" id="home" data-testid="home-section">
       <div className="hero-copy">
         <p className="eyebrow"><span /> Designed with intention</p>
-        <h1>Make room<br />for <em>the good</em> things.</h1>
+        <h1 data-testid="home-heading">Make room<br />for <em>the good</em> things.</h1>
         <p className="hero-description">
           A considered collection for slower mornings, well-loved spaces, and
           the everyday moments in between.
         </p>
-        <a className="button-link" href="#items">
+        <a className="button-link" href="/items" data-testid="home-items-link">
           Find your favorites <span aria-hidden="true">↗</span>
         </a>
         <div className="hero-note">
@@ -18,7 +18,12 @@ export default function HomeSection() {
           <span>Less, but more meaningful.</span>
         </div>
       </div>
-      <div className="hero-art" role="img" aria-label="Sunlit still life of a vase and a leafy branch">
+      <div
+        className="hero-art"
+        role="img"
+        aria-label="Sunlit still life of a vase and a leafy branch"
+        data-testid="home-hero-art"
+      >
         <div className="sun-disc" />
         <div className="art-shadow" />
         <div className="branch branch--one" />
